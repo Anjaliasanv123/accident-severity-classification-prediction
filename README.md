@@ -1,4 +1,4 @@
-# accident-severity-classification-prediction
+
 # Accident Severity Classification and Prediction
 
 Goal: Predict accident severity (Slight, Serious, Fatal).
@@ -6,7 +6,7 @@ Goal: Predict accident severity (Slight, Serious, Fatal).
 Dataset: https://data.mendeley.com/datasets/xytv86278f
 (Tarikwa Tesfa Bedane), 12316 rows, 32 columns.
 
-Steps: removed duplicates, filled missing values,
+Steps: checked for duplicates(none found), filled missing values,
 extracted hour from time, charts, model training.
 
 Observations: most accidents are slight. Peaks at
